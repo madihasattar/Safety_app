@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154251251796",
+    "project_id": "safety-app-be62a",
+    "storage_bucket": "safety-app-be62a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154251251796:android:3f302c84ccab4fb6af9dc1",
+        "android_client_info": {
+          "package_name": "com.example.madproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEK5i0yU_b035i3wOw5TX3jHCAAF61lDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
